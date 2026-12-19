@@ -22,3 +22,7 @@ Le [workflow](.github/workflows/ci.yml) démarre à chaque push sur `main` et à
 ## Diagnostiquer un échec
 
 Dans [Actions](https://github.com/oumaymabelgharib-a11y/Lab4-DevOps/actions), ouvrir une exécution puis le job `build`. Si une assertion échoue, lire la valeur attendue et la valeur obtenue dans **Exécuter les tests**. Corriger la fonction concernée, relancer `npm test` localement puis pousser la correction pour déclencher une nouvelle vérification.
+
+## Vérification locale
+
+Les cinq tests couvrent les opérations du sujet, deux nombres opposés, la multiplication par zéro et le produit de deux nombres négatifs. Sur une copie temporaire, le remplacement de `a + b` par `a - b` a fait échouer les deux tests d’addition. Pour `add(2, 3)`, le résultat obtenu était −1 au lieu de 5. Le processus a renvoyé le code 1, ce qui ferait échouer le job. Avec la bonne implémentation, les cinq tests passent.
