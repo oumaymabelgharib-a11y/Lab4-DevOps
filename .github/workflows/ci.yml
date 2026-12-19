@@ -1,0 +1,30 @@
+﻿name: CI Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v6
+      - name: Installer Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: '18'
+          cache: npm
+      - name: Vérifier les versions
+        run: |
+          node --version
+          npm --version
+      - name: Installer les dépendances
+        run: npm ci
+      - name: Exécuter les tests
+        run: npm test
