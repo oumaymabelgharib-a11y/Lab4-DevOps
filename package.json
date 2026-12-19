@@ -1,0 +1,9 @@
+{
+  "name": "ci-lab-nodejs",
+  "version": "1.0.0",
+  "description": "Lab 4 - CI avec GitHub Actions",
+  "main": "index.js",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "license": "ISC"
+}
